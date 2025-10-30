@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>question 🔎</title>
+
+        <link rel="shortcut icon"
+            href="./freepik_assistant_1755780012397.png"
+            type="image/x-icon" />
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <!-- header -->
+        <h1>🎯 🎮 لعبة الأسئلة بين الأصدقاء 🎯</h1>
+        <h2>😉 🦾 اختر سؤالا وأجب عنه </h2>
+        <div class="grid" id="grid"></div>
+
+        <!-- modal replay or close -->
+        <div class="modal" id="modal">
+            <div class="modal-content">
+                <h2 id="questionTitle"></h2>
+                <p id="questionText"></p>
+                <button class="done" id="doneBtn">تمت الإجابة</button>
+                <button class="close" id="closeBtn">إغلاق</button>
+            </div>
+        </div>
+
+        <!-- finish question -->
+        <div class="fin" id="fin">
+            <div class="finn">
+                <h2> كل الأسئلة خلصت 😊😊 </h2>
+                <button class="done" id="done1">العب من جديد🦾</button>
+            </div>
+        </div>
+
+        <script src="./main.js"></script>
+    </body>
+</html>
